@@ -1,1 +1,7 @@
 Welcome to the azure-cli wiki!
+
+Security Vulnerability Public Notice
+
+There is a security vulnerability in one or more of azure.cli dependencies.
+
+1. Pipfile.lock in 2.0.2. Learn more, https://nvd.nist.gov/vuln/detail/CVE-2018-7750[CVE-2018-7750].
