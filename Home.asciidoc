@@ -1,4 +1,4 @@
-Welcome to the azure-cli wiki!
+Welcome to the https://github.com/Cristie/azure-cli[azure-cli] Wiki.
 
 Security Vulnerability Public Notice
 
